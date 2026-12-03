@@ -120,4 +120,5 @@ GitHub:
 - [JJTK780](https://github.com/JJTK780)
 - [drupathmm](https://github.com/drupathmm)
 
-LinkedIn profile: (https://www.linkedin.com/in/jefsonjacob)
+LinkedIn profile: (https://www.linkedin.com/in/jefsonjacob) 
+LinkedIn profile: (www.linkedin.com/in/drupathmm)
